@@ -34,13 +34,6 @@
 
 ---
 
-   ```
-   feat: add <脚本描述>
-   docs: update README for <脚本名>
-   ```
-
----
-
 ## 📄 License
 
 MIT © [chenxuevan](https://github.com/<chenxuevan>)
